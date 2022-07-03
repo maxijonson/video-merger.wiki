@@ -1,4 +1,4 @@
-# Description
+# Video Merger
 
 Video Merger is an Express server that receives videos and merges them into a single video. The whole project was built to be usable by an iOS Shortcut that is available in the Share Sheet.
 
